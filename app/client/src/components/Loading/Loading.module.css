@@ -1,0 +1,28 @@
+.loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    max-width: 40rem;
+}
+
+.wheel {
+    animation: spin 1s linear infinite;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.loading.main .wheel {
+    font-size: 4rem;
+    color: gray;
+    margin: 4rem;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}

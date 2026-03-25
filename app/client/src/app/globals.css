@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+input {
+    border: 0.02rem solid rgb(71, 32, 107);
+    padding: 0.2rem;
+    border-radius: 0.2rem;
+}
+
+input:focus,
+input:hover,
+input:active {
+    outline: 0.02rem solid rgb(71, 32, 107);
+}
+
+button {
+    background-color: rgb(71, 32, 107);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+}
+
+button:hover {
+    background-color: rgb(39, 18, 59);
+}

@@ -1,0 +1,21 @@
+.logo {
+    font-size: 3rem;
+    color: rgb(71, 32, 107);
+}
+
+@keyframes scaleAnimation {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.025);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.logo.big {
+    font-size: 6rem;
+    animation: scaleAnimation 2s infinite linear;
+}

@@ -1,0 +1,35 @@
+.resultsItem {
+    padding: 2rem 0;
+    border-bottom: 1px solid rgb(214, 214, 214);
+}
+
+.resultsItem:last-of-type {
+    border-bottom: none;
+}
+
+.title {
+    font-weight: bold;
+}
+
+.url {
+    color: #20696b;
+}
+
+.resultsItem ul:hover > .title {
+    color: rgb(71, 32, 107);
+}
+
+.resultsItem dl {
+    display: flex;
+    color: rgb(71, 32, 107);
+    gap: 0.25rem;
+    margin-top: 1rem;
+}
+
+.resultsItem dt::after {
+    content: ":";
+}
+
+.resultsItem dd {
+    margin-right: 2rem;
+}

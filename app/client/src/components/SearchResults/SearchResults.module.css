@@ -1,0 +1,21 @@
+.searchResults {
+    margin-left: 2rem;
+}
+
+.searchResults h1 {
+    font-size: 2rem;
+    margin-top: 2rem;
+}
+
+.searchResults ul {
+    max-width: min(60rem, 100vw);
+}
+
+.noResults {
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: gray;
+    padding: 2rem;
+}

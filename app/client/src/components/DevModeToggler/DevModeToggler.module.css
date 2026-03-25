@@ -1,0 +1,47 @@
+.toggler {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    margin: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+}
+
+.toggler label {
+    position: relative;
+    display: flex;
+    cursor: pointer;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.toggler input[type="checkbox"] {
+    display: none;
+}
+
+.toggleCircleWrapper {
+    background-color: rgb(175, 175, 175);
+    width: 2.4rem;
+    height: 1.4rem;
+    border-radius: 1.4rem;
+    transition: background-color 0.1s;
+}
+
+.toggleCircle {
+    width: 1rem;
+    height: 1rem;
+    margin: 0.2rem;
+    border-radius: 50%;
+    background-color: #f0f0f0;
+    transition: background-color 0.1s, transform 0.1s;
+}
+
+.toggler input[type="checkbox"]:checked + .toggleCircleWrapper {
+    background-color: rgb(71, 32, 107);
+}
+
+.toggler input[type="checkbox"]:checked + .toggleCircleWrapper .toggleCircle {
+    transform: translateX(100%);
+}

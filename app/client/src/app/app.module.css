@@ -1,0 +1,19 @@
+.main {
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    padding-top: calc(40vh - 10rem);
+}
+
+.adminLink {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 1rem;
+    color: rgb(71, 32, 107);
+}
+
+.adminLink:hover {
+    color: rgb(39, 18, 59);
+}

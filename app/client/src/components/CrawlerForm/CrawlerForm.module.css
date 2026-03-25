@@ -1,0 +1,46 @@
+.form {
+    width: 20rem;
+    max-width: 100vw;
+    display: grid;
+    gap: 2rem;
+}
+
+.form h2 {
+    font-size: 3rem;
+}
+
+.form label {
+    display: flex;
+    flex-direction: column;
+}
+
+.form input {
+    border: 0.02rem solid rgb(71, 32, 107);
+    padding: 0.2rem;
+}
+
+.form button {
+    background-color: rgb(71, 32, 107);
+    color: white;
+    padding: 0.5rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.form button:hover {
+    background-color: rgb(39, 18, 59);
+}
+
+.form button:disabled {
+    background-color: rgb(174, 149, 196);
+}
+
+.error {
+    color: rgb(146, 32, 32);
+}
+
+.response {
+    color: rgb(69, 156, 69);
+}

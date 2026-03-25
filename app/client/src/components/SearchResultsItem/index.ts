@@ -1,0 +1,1 @@
+export { SearchResultsItem } from "./SearchResultsItem";
